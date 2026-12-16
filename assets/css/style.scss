@@ -1,1 +1,8 @@
+@import "{{ site.theme }}";
 
+body {
+  background-image: url('/allure-of-nature/mikmiktest.png');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
