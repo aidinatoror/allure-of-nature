@@ -1,3 +1,6 @@
 # allure-of-nature
 yo
-![mikemike](assets/scream.gif)
+<br>
+<br>
+<br>
+![mikemike](assets/css/scream.gif)
