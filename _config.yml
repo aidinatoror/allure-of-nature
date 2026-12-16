@@ -1,6 +1,8 @@
+
+theme: jekyll-theme-minimal
+
 title: Allure of Nature site
 description: test desciption
 url: "https://github.io/aidinatoror/allure-of-nature" # Base hostname and protocol
 baseurl: "/allure-of-nature" 
 
-theme: jekyll-theme-minimal
