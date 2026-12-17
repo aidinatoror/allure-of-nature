@@ -3,8 +3,8 @@ remote_theme: pages-themes/hacker@v0.2.0
 plugins:
 - jekyll-remote-theme # add this line to the plugins list if you already have one
 
-title: Allure of Nature site
-description: test desciption
-url: "https://github.io/aidinatoror/allure-of-nature" # Base hostname and protocol
-baseurl: "/allure-of-nature" 
+#title: Allure of Nature site
+#description: test desciption
+#url: "https://github.io/aidinatoror/allure-of-nature" # Base hostname and protocol
+#baseurl: "/allure-of-nature" 
 
